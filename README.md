@@ -73,7 +73,7 @@ submission. All analyses of the revised article use the configurations selected 
 
 Results are written to `results/` (not included; about 2 GB) and summarized into `reports/`. The order below is the
 order in which the jobs depend on each other. The scripts that compute the tests, tables and figures (steps 8, 9, 9b,
-17 and 18) read the per-run files in `results/`, so they can be run only after the experiments have been run; the
+15, 17 and 18) read the per-run files in `results/`, so they can be run only after the experiments have been run; the
 summaries they produced for the article are in `reports/` and `figures/`.
 
 | Step | Job / command | Output | Used in the article |
