@@ -54,6 +54,8 @@ pip install -r requirements.txt
 The experiments were run on a SLURM cluster with 32–64 CPU cores per job; `run_experiment.py` and `rev_al.py`
 parallelize over CPU cores (`--jobs`, default: all available). Each job file in `slurm/` activates a conda environment
 named `maya_env`; replace the two `conda` lines with your own environment. All commands are run from the repository root.
+The experiment scripts share data with their worker processes through the `fork` start method of `multiprocessing`,
+so they run on Linux (not on Windows, and on macOS only with the start method set to `fork`).
 
 ## Quick check
 
@@ -70,7 +72,9 @@ submission. All analyses of the revised article use the configurations selected 
 ## How each result of the article is produced
 
 Results are written to `results/` (not included; about 2 GB) and summarized into `reports/`. The order below is the
-order in which the jobs depend on each other.
+order in which the jobs depend on each other. The scripts that compute the tests, tables and figures (steps 8, 9, 9b,
+17 and 18) read the per-run files in `results/`, so they can be run only after the experiments have been run; the
+summaries they produced for the article are in `reports/` and `figures/`.
 
 | Step | Job / command | Output | Used in the article |
 |---|---|---|---|
@@ -83,7 +87,7 @@ order in which the jobs depend on each other.
 | 7. Active learning (rule selected within each split) | `slurm/al.sbatch` | `reports/al_selected_split{42,1,2}.json`, `reports/al_validation_summary_split{42,1,2}.csv`, `results/al_test/` (`reports/al_selected_split{42,1,2}_before_diversity.json`: the selections before the coverage-aware diversity rule was added) | Table S8; Results 3.3 |
 | 8. Active learning vs fixed sampling | `python al_compare.py --al results/al_test/*.csv --fixed results/robust_eval/*.csv` | `reports/al_vs_fixed.csv`, `reports/al_learning_curves.csv` | Results 3.3, Fig. 4 |
 | 9. Primary tests | `python primary_tests.py` | `reports/primary_tests_holm.csv`, `reports/primary_tests_by_split.csv` | Table S15 |
-| 9b. Primary contrasts with independent cohorts as units | `python cohort_tests.py` (after step 13) | `reports/primary_tests_cohorts.csv`, `reports/primary_tests_cohorts_values.csv` | Methods 2.7, Results 3.1 and 3.3, Table S19 |
+| 9b. Primary contrasts with the additional cohorts as units | `python cohort_tests.py` (after step 13) | `reports/primary_tests_cohorts.csv`, `reports/primary_tests_cohorts_values.csv` | Methods 2.7, Results 3.1 and 3.3, Table S19 |
 | 9c. Reference ranking among eligible patients only; binary labels under margin-dependent noise | `slurm/sensitivity_checks.sbatch`, `slurm/conf_noise_complexity.sbatch` (`run_experiment.py` and `rev_al.py` with `--ref-eligible`; `sensitivity_checks.py`) | `reports/reference_agreement.csv`, `reports/reference_sensitivity.csv`, `reports/conf_ablation_margin_noise.csv`, `reports/conf_ablation_margin_noise_complexity.csv` | Methods 2.6, Results 3.2, Section S2.5, Table S20 |
 | 10. Label noise at 10% and 20% | `slurm/complexity.sbatch` | `reports/model_comparison_complexity.csv` | Results 3.2 |
 | 11. Confidence ablation, engineered and oracle linear models, captured utility, exposure caps | `slurm/extra.sbatch` | `results/extra/`, `results/al_extra/` | Results 3.2–3.3, Table S11 |
@@ -94,7 +98,6 @@ order in which the jobs depend on each other.
 | 16. LLM raters | see below | `reports/claude_labels_*.csv` | Results 3.4, Fig. 5, Supplementary Material 1 (Sections S2.4 and S9) |
 | 16b. XGBoost regularization (sensitivity) | `python xgb_regularization_check.py` | `reports/xgb_regularization_llm.csv`, `reports/xgb_regularization_simulators.csv` | Results 3.4, Supplementary Material 1 (Section S4.2) |
 | 17. Tables and numbers | `python paper_numbers.py` | `reports/paper_numbers.json` | Tables 1–2, S11, S16, S17 and the numbers quoted in the text |
-
 | 18. Figures | `python make_figures.py --out figures` | `figures/` | Figs. 2–5, Fig. S1 |
 | 19. Workflow figure | `python make_fig1.py figures` | `figures/fig1.png`, `figures/fig1.pdf` | Fig. 1 |
 
@@ -132,8 +135,8 @@ python claude_calibration.py   # repeatability and order consistency by stated c
 ## Original submission
 
 `legacy/` contains the code of the original submission (notebooks and drivers for fixed sampling and active learning,
-including the Optuna tuning). The exact submitted state is the branch `submitted-v1`. The revised analyses do not use
-this code; the differences (corrected simulators, metric definitions, model selection on validation data, removal of
+including the Optuna tuning). The revised analyses do not use
+this code; the differences (revised simulators, metric definitions, model selection on validation data, removal of
 the rule-derived prior pairs from the primary analyses) are described in the article and its supplements.
 
 ## License
