@@ -1,0 +1,23 @@
+{
+ "logistic_regression": {
+  "off": {
+   "100": "lr_C1",
+   "1000": "lr_C0.1",
+   "400": "lr_C1"
+  }
+ },
+ "ranknet": {
+  "off": {
+   "100": "rn_lr0.0003_wd0.01_do0.1_bs32_soft1_headnoln",
+   "1000": "rn_lr0.001_wd0.0001_do0.1_bs32_soft1_headnoln",
+   "400": "rn_lr0.001_wd0.0001_do0.1_bs32_soft1_headnoln"
+  }
+ },
+ "xgb": {
+  "off": {
+   "100": "xgb_d2_e0.05_r100",
+   "1000": "xgb_d2_e0.05_r500",
+   "400": "xgb_d2_e0.05_r500"
+  }
+ }
+}

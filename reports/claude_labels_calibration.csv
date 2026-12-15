@@ -1,0 +1,16 @@
+rater,confidence,n_heldout,repeated_in_both_passes,unchanged_when_reversed,share_of_training_answers
+claude-haiku-5-5,1,2,0.5,1.0,0.01
+claude-haiku-5-5,2,31,0.8387,0.9355,0.1547
+claude-haiku-5-5,3,48,0.9583,1.0,0.214
+claude-haiku-5-5,4,76,0.9868,1.0,0.3387
+claude-haiku-5-5,5,43,1.0,1.0,0.2827
+claude-sonnet-5-5,1,0,,,0.008
+claude-sonnet-5-5,2,26,0.8846,0.8846,0.12
+claude-sonnet-5-5,3,60,0.9667,1.0,0.238
+claude-sonnet-5-5,4,68,1.0,1.0,0.3527
+claude-sonnet-5-5,5,46,1.0,1.0,0.2813
+claude-opus-5-5,1,2,1.0,0.5,0.016
+claude-opus-5-5,2,39,0.7179,0.7179,0.1613
+claude-opus-5-5,3,59,1.0,0.9831,0.2367
+claude-opus-5-5,4,53,1.0,1.0,0.3467
+claude-opus-5-5,5,47,1.0,1.0,0.2393

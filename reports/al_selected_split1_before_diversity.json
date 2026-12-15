@@ -1,0 +1,5 @@
+{
+ "logistic_regression": "al_topk_pure",
+ "ranknet": "al_uncertainty_pure",
+ "xgb": "al_topk_7030"
+}

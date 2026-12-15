@@ -1,0 +1,25 @@
+units,family,contrast,metric,budget,n_cohorts,mean_diff,ci_lo,ci_hi,min_diff,max_diff,wins,t,p_raw,p_wilcoxon,p_holm,p_wilcoxon_holm
+"8 cohorts of 1,000",secondary,C1 RankNet - LR,elig_accuracy,400,8,0.0077,0.00502,0.01038,0.00432,0.0143,8,6.80224,0.00025,0.00781,,
+"8 cohorts of 1,000",primary,C1 RankNet - LR,elig_auc,400,8,0.00742,0.00609,0.00875,0.00592,0.01064,8,13.15913,0.0,0.00781,2e-05,0.0625
+"8 cohorts of 1,000",primary,C1 RankNet - LR,elig_ndcg20,400,8,0.00294,-0.02433,0.0302,-0.05328,0.05502,4,0.25486,0.80616,0.84375,0.80616,0.84375
+"8 cohorts of 1,000",secondary,C1 RankNet - LR,elig_accuracy,1000,8,0.02109,0.01902,0.02316,0.01861,0.02524,8,24.10478,0.0,0.00781,,
+"8 cohorts of 1,000",primary,C1 RankNet - LR,elig_auc,1000,8,0.01315,0.01168,0.01463,0.01172,0.01676,8,21.12916,0.0,0.00781,0.0,0.0625
+"8 cohorts of 1,000",primary,C1 RankNet - LR,elig_ndcg20,1000,8,0.03551,0.01365,0.05738,-0.00371,0.07204,7,3.84029,0.00637,0.01562,0.01912,0.0625
+"8 cohorts of 1,000",secondary,C2 RankNet AL - fixed systematic,elig_accuracy,400,8,0.00419,-0.00114,0.00953,-0.00835,0.01049,6,1.85782,0.10555,0.10938,,
+"8 cohorts of 1,000",primary,C2 RankNet AL - fixed systematic,elig_auc,400,8,0.00124,-0.00159,0.00407,-0.00449,0.00533,5,1.03794,0.33382,0.38281,0.66763,0.76562
+"8 cohorts of 1,000",primary,C2 RankNet AL - fixed systematic,elig_ndcg20,400,8,0.08031,0.05187,0.10875,0.05001,0.12588,8,6.67683,0.00028,0.00781,0.00142,0.0625
+"8 cohorts of 1,000",secondary,C2 RankNet AL - fixed systematic,elig_accuracy,1000,8,0.01506,0.01339,0.01673,0.01281,0.01874,8,21.30263,0.0,0.00781,,
+"8 cohorts of 1,000",primary,C2 RankNet AL - fixed systematic,elig_auc,1000,8,0.0043,0.00287,0.00574,0.00197,0.00727,8,7.08787,0.0002,0.00781,0.00117,0.0625
+"8 cohorts of 1,000",primary,C2 RankNet AL - fixed systematic,elig_ndcg20,1000,8,0.07144,0.03757,0.10531,0.02509,0.13357,8,4.98725,0.00159,0.00781,0.00635,0.0625
+all 10 cohorts,secondary,C1 RankNet - LR,elig_accuracy,400,10,0.00785,0.00571,0.00998,0.00432,0.0143,10,8.32296,2e-05,0.00195,,
+all 10 cohorts,primary,C1 RankNet - LR,elig_auc,400,10,0.00761,0.00653,0.0087,0.00592,0.01064,10,15.86228,0.0,0.00195,0.0,0.01562
+all 10 cohorts,primary,C1 RankNet - LR,elig_ndcg20,400,10,0.0006,-0.02028,0.02149,-0.05328,0.05502,4,0.06546,0.94924,1.0,1.0,1.0
+all 10 cohorts,secondary,C1 RankNet - LR,elig_accuracy,1000,10,0.02084,0.01913,0.02256,0.01809,0.02524,10,27.53663,0.0,0.00195,,
+all 10 cohorts,primary,C1 RankNet - LR,elig_auc,1000,10,0.01295,0.01177,0.01414,0.01133,0.01676,10,24.73461,0.0,0.00195,0.0,0.01562
+all 10 cohorts,primary,C1 RankNet - LR,elig_ndcg20,1000,10,0.03441,0.01673,0.0521,-0.00371,0.07204,9,4.40183,0.00172,0.00391,0.00686,0.01562
+all 10 cohorts,secondary,C2 RankNet AL - fixed systematic,elig_accuracy,400,10,0.00122,-0.00487,0.0073,-0.01308,0.01049,6,0.45225,0.6618,0.625,,
+all 10 cohorts,primary,C2 RankNet AL - fixed systematic,elig_auc,400,10,-0.00023,-0.0033,0.00285,-0.00641,0.00533,5,-0.1663,0.8716,0.8457,1.0,1.0
+all 10 cohorts,primary,C2 RankNet AL - fixed systematic,elig_ndcg20,400,10,0.11345,0.05331,0.17359,0.05001,0.32208,10,4.26755,0.00209,0.00195,0.00686,0.01562
+all 10 cohorts,secondary,C2 RankNet AL - fixed systematic,elig_accuracy,1000,10,0.01461,0.01317,0.01606,0.01221,0.01874,10,22.86682,0.0,0.00195,,
+all 10 cohorts,primary,C2 RankNet AL - fixed systematic,elig_auc,1000,10,0.00421,0.00312,0.00531,0.00197,0.00727,10,8.69233,1e-05,0.00195,7e-05,0.01562
+all 10 cohorts,primary,C2 RankNet AL - fixed systematic,elig_ndcg20,1000,10,0.085,0.04972,0.12029,0.02509,0.17827,10,5.45004,0.00041,0.00195,0.00203,0.01562

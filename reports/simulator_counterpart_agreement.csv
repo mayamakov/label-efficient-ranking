@@ -1,0 +1,6 @@
+rule_sim,utility_sim,pairs_both_decided,same_direction,kendall_tau_reference_rankings
+1,6,493114,0.7108,0.4188
+2,7,493105,0.8294,0.6986
+3,8,487896,0.8008,0.6079
+4,9,495127,0.8215,0.6495
+5,10,498340,0.7608,0.5525

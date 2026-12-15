@@ -1,0 +1,121 @@
+contrast,metric,budget,cohort,diff
+C1 RankNet - LR,elig_ndcg20,400,n2000_rho1_seed11,-0.00692
+C1 RankNet - LR,elig_ndcg20,400,n2000_rho1_seed12,-0.01054
+C1 RankNet - LR,elig_ndcg20,400,rho0.5_seed1,0.01462
+C1 RankNet - LR,elig_ndcg20,400,rho0.5_seed2,-0.05328
+C1 RankNet - LR,elig_ndcg20,400,rho0_seed1,-0.01065
+C1 RankNet - LR,elig_ndcg20,400,rho0_seed2,-0.00744
+C1 RankNet - LR,elig_ndcg20,400,rho1_seed1,0.05502
+C1 RankNet - LR,elig_ndcg20,400,rho1_seed2,0.03185
+C1 RankNet - LR,elig_ndcg20,400,rho1_seed3,0.00742
+C1 RankNet - LR,elig_ndcg20,400,rho1_seed4,-0.01404
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,n2000_rho1_seed11,0.16996
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,n2000_rho1_seed12,0.32208
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho0.5_seed1,0.05001
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho0.5_seed2,0.11699
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho0_seed1,0.12588
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho0_seed2,0.05772
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho1_seed1,0.11944
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho1_seed2,0.06767
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho1_seed3,0.05245
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,rho1_seed4,0.0523
+C1 RankNet - LR,elig_auc,400,n2000_rho1_seed11,0.00923
+C1 RankNet - LR,elig_auc,400,n2000_rho1_seed12,0.00751
+C1 RankNet - LR,elig_auc,400,rho0.5_seed1,0.01064
+C1 RankNet - LR,elig_auc,400,rho0.5_seed2,0.0083
+C1 RankNet - LR,elig_auc,400,rho0_seed1,0.00646
+C1 RankNet - LR,elig_auc,400,rho0_seed2,0.00738
+C1 RankNet - LR,elig_auc,400,rho1_seed1,0.00592
+C1 RankNet - LR,elig_auc,400,rho1_seed2,0.00639
+C1 RankNet - LR,elig_auc,400,rho1_seed3,0.00821
+C1 RankNet - LR,elig_auc,400,rho1_seed4,0.00607
+C2 RankNet AL - fixed systematic,elig_auc,400,n2000_rho1_seed11,-0.00578
+C2 RankNet AL - fixed systematic,elig_auc,400,n2000_rho1_seed12,-0.00641
+C2 RankNet AL - fixed systematic,elig_auc,400,rho0.5_seed1,0.00084
+C2 RankNet AL - fixed systematic,elig_auc,400,rho0.5_seed2,-0.00071
+C2 RankNet AL - fixed systematic,elig_auc,400,rho0_seed1,-0.00449
+C2 RankNet AL - fixed systematic,elig_auc,400,rho0_seed2,-0.00144
+C2 RankNet AL - fixed systematic,elig_auc,400,rho1_seed1,0.00423
+C2 RankNet AL - fixed systematic,elig_auc,400,rho1_seed2,0.00173
+C2 RankNet AL - fixed systematic,elig_auc,400,rho1_seed3,0.00443
+C2 RankNet AL - fixed systematic,elig_auc,400,rho1_seed4,0.00533
+C1 RankNet - LR,elig_accuracy,400,n2000_rho1_seed11,0.01036
+C1 RankNet - LR,elig_accuracy,400,n2000_rho1_seed12,0.00652
+C1 RankNet - LR,elig_accuracy,400,rho0.5_seed1,0.0143
+C1 RankNet - LR,elig_accuracy,400,rho0.5_seed2,0.00664
+C1 RankNet - LR,elig_accuracy,400,rho0_seed1,0.00724
+C1 RankNet - LR,elig_accuracy,400,rho0_seed2,0.00777
+C1 RankNet - LR,elig_accuracy,400,rho1_seed1,0.00554
+C1 RankNet - LR,elig_accuracy,400,rho1_seed2,0.00432
+C1 RankNet - LR,elig_accuracy,400,rho1_seed3,0.0102
+C1 RankNet - LR,elig_accuracy,400,rho1_seed4,0.00558
+C2 RankNet AL - fixed systematic,elig_accuracy,400,n2000_rho1_seed11,-0.01308
+C2 RankNet AL - fixed systematic,elig_accuracy,400,n2000_rho1_seed12,-0.00829
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho0.5_seed1,0.00382
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho0.5_seed2,0.00313
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho0_seed1,-0.00835
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho0_seed2,-0.00014
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho1_seed1,0.01019
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho1_seed2,0.00454
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho1_seed3,0.01049
+C2 RankNet AL - fixed systematic,elig_accuracy,400,rho1_seed4,0.00985
+C1 RankNet - LR,elig_ndcg20,1000,n2000_rho1_seed11,0.0118
+C1 RankNet - LR,elig_ndcg20,1000,n2000_rho1_seed12,0.04825
+C1 RankNet - LR,elig_ndcg20,1000,rho0.5_seed1,0.03809
+C1 RankNet - LR,elig_ndcg20,1000,rho0.5_seed2,-0.00371
+C1 RankNet - LR,elig_ndcg20,1000,rho0_seed1,0.03838
+C1 RankNet - LR,elig_ndcg20,1000,rho0_seed2,0.00806
+C1 RankNet - LR,elig_ndcg20,1000,rho1_seed1,0.07204
+C1 RankNet - LR,elig_ndcg20,1000,rho1_seed2,0.06355
+C1 RankNet - LR,elig_ndcg20,1000,rho1_seed3,0.04717
+C1 RankNet - LR,elig_ndcg20,1000,rho1_seed4,0.02051
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,n2000_rho1_seed11,0.10028
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,n2000_rho1_seed12,0.17827
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho0.5_seed1,0.12596
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho0.5_seed2,0.06168
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho0_seed1,0.08438
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho0_seed2,0.02509
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho1_seed1,0.13357
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho1_seed2,0.03398
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho1_seed3,0.04359
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,rho1_seed4,0.06325
+C1 RankNet - LR,elig_auc,1000,n2000_rho1_seed11,0.01295
+C1 RankNet - LR,elig_auc,1000,n2000_rho1_seed12,0.01133
+C1 RankNet - LR,elig_auc,1000,rho0.5_seed1,0.01454
+C1 RankNet - LR,elig_auc,1000,rho0.5_seed2,0.01676
+C1 RankNet - LR,elig_auc,1000,rho0_seed1,0.01191
+C1 RankNet - LR,elig_auc,1000,rho0_seed2,0.0136
+C1 RankNet - LR,elig_auc,1000,rho1_seed1,0.01175
+C1 RankNet - LR,elig_auc,1000,rho1_seed2,0.01223
+C1 RankNet - LR,elig_auc,1000,rho1_seed3,0.01272
+C1 RankNet - LR,elig_auc,1000,rho1_seed4,0.01172
+C2 RankNet AL - fixed systematic,elig_auc,1000,n2000_rho1_seed11,0.00359
+C2 RankNet AL - fixed systematic,elig_auc,1000,n2000_rho1_seed12,0.00409
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho0.5_seed1,0.00393
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho0.5_seed2,0.00366
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho0_seed1,0.00407
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho0_seed2,0.00197
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho1_seed1,0.00727
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho1_seed2,0.00571
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho1_seed3,0.00258
+C2 RankNet AL - fixed systematic,elig_auc,1000,rho1_seed4,0.00525
+C1 RankNet - LR,elig_accuracy,1000,n2000_rho1_seed11,0.02163
+C1 RankNet - LR,elig_accuracy,1000,n2000_rho1_seed12,0.01809
+C1 RankNet - LR,elig_accuracy,1000,rho0.5_seed1,0.02335
+C1 RankNet - LR,elig_accuracy,1000,rho0.5_seed2,0.02524
+C1 RankNet - LR,elig_accuracy,1000,rho0_seed1,0.01931
+C1 RankNet - LR,elig_accuracy,1000,rho0_seed2,0.0199
+C1 RankNet - LR,elig_accuracy,1000,rho1_seed1,0.01861
+C1 RankNet - LR,elig_accuracy,1000,rho1_seed2,0.01872
+C1 RankNet - LR,elig_accuracy,1000,rho1_seed3,0.02306
+C1 RankNet - LR,elig_accuracy,1000,rho1_seed4,0.02051
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,n2000_rho1_seed11,0.01342
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,n2000_rho1_seed12,0.01221
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho0.5_seed1,0.01551
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho0.5_seed2,0.01427
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho0_seed1,0.01323
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho0_seed2,0.01281
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho1_seed1,0.01874
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho1_seed2,0.01609
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho1_seed3,0.01347
+C2 RankNet AL - fixed systematic,elig_accuracy,1000,rho1_seed4,0.01635

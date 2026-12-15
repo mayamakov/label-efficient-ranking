@@ -1,0 +1,5 @@
+{
+ "logistic_regression": "al_topk_7030",
+ "ranknet": "al_diversity_pure",
+ "xgb": "al_diversity_7030"
+}

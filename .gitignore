@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pkl
+*.pth
+results/
+*.out
+.env
+logs/*
+!logs/.gitkeep
+cache/
+

@@ -1,0 +1,9 @@
+contrast,metric,budget,n_rep,mean_diff,ci_lo,ci_hi,wins,t,p_raw,p_holm
+C1 RankNet - LR,elig_ndcg20,400,9,0.00785,-0.01037,0.02607,5,0.99376,0.34944,0.3751
+C2 RankNet AL - fixed systematic,elig_ndcg20,400,9,0.06479,0.01523,0.11435,7,3.01478,0.01669,0.08346
+C1 RankNet - LR,elig_auc,400,9,0.00803,0.00646,0.0096,9,11.78892,0.0,2e-05
+C2 RankNet AL - fixed systematic,elig_auc,400,9,0.00457,-0.00084,0.00999,8,1.94789,0.08728,0.26183
+C1 RankNet - LR,elig_ndcg20,1000,9,0.03046,0.01333,0.0476,9,4.0994,0.00344,0.02064
+C2 RankNet AL - fixed systematic,elig_ndcg20,1000,9,0.05077,0.00243,0.0991,6,2.42208,0.04171,0.16686
+C1 RankNet - LR,elig_auc,1000,9,0.01385,0.01283,0.01486,9,31.33922,0.0,0.0
+C2 RankNet AL - fixed systematic,elig_auc,1000,9,0.00361,-0.00217,0.00939,7,1.44101,0.18755,0.3751

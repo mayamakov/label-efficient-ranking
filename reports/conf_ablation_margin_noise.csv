@@ -1,0 +1,85 @@
+budget,metric,quantity,weighted,binary,mean,ci_lo,ci_hi,n_rep,wins
+100,elig_ndcg20,ranknet: confidence-weighted - binary,0.4293,0.4103,0.019,-0.0045,0.0426,9,8
+100,elig_ndcg20,xgb: confidence-weighted - binary,0.4373,0.4307,0.0066,-0.011,0.0242,9,5
+100,elig_ndcg20,logistic_regression: confidence-weighted - binary,0.5663,0.5765,-0.0102,-0.0224,0.0021,9,2
+100,elig_ndcg20,ranknet - logistic_regression (confidence-weighted labels),,,-0.137,-0.1616,-0.1124,9,0
+100,elig_ndcg20,ranknet - xgb (confidence-weighted labels),,,-0.008,-0.0468,0.0308,9,5
+100,elig_ndcg20,ranknet - logistic_regression (binary labels),,,-0.1662,-0.1977,-0.1347,9,0
+100,elig_ndcg20,ranknet - xgb (binary labels),,,-0.0204,-0.0571,0.0162,9,4
+100,elig_p20,ranknet: confidence-weighted - binary,0.3808,0.355,0.0258,0.007,0.0447,9,7
+100,elig_p20,xgb: confidence-weighted - binary,0.4081,0.4058,0.0022,-0.0103,0.0147,9,5
+100,elig_p20,logistic_regression: confidence-weighted - binary,0.4958,0.5039,-0.0081,-0.0206,0.0045,9,4
+100,elig_p20,ranknet - logistic_regression (confidence-weighted labels),,,-0.115,-0.1476,-0.0824,9,0
+100,elig_p20,ranknet - xgb (confidence-weighted labels),,,-0.0272,-0.0635,0.0091,9,3
+100,elig_p20,ranknet - logistic_regression (binary labels),,,-0.1489,-0.186,-0.1118,9,0
+100,elig_p20,ranknet - xgb (binary labels),,,-0.0508,-0.0954,-0.0062,9,1
+100,elig_auc,ranknet: confidence-weighted - binary,0.8552,0.8352,0.02,0.0113,0.0287,9,9
+100,elig_auc,xgb: confidence-weighted - binary,0.8815,0.8776,0.0039,0.0008,0.0069,9,8
+100,elig_auc,logistic_regression: confidence-weighted - binary,0.9,0.9032,-0.0032,-0.0054,-0.001,9,1
+100,elig_auc,ranknet - logistic_regression (confidence-weighted labels),,,-0.0448,-0.0622,-0.0274,9,0
+100,elig_auc,ranknet - xgb (confidence-weighted labels),,,-0.0263,-0.0443,-0.0083,9,1
+100,elig_auc,ranknet - logistic_regression (binary labels),,,-0.068,-0.085,-0.0509,9,0
+100,elig_auc,ranknet - xgb (binary labels),,,-0.0424,-0.0597,-0.0252,9,0
+400,elig_ndcg20,ranknet: confidence-weighted - binary,0.673,0.6333,0.0397,0.0231,0.0563,9,9
+400,elig_ndcg20,xgb: confidence-weighted - binary,0.631,0.6157,0.0153,-0.0023,0.0329,9,8
+400,elig_ndcg20,logistic_regression: confidence-weighted - binary,0.6844,0.6858,-0.0013,-0.0115,0.0088,9,5
+400,elig_ndcg20,ranknet - logistic_regression (confidence-weighted labels),,,-0.0114,-0.0301,0.0073,9,3
+400,elig_ndcg20,ranknet - xgb (confidence-weighted labels),,,0.0421,0.0027,0.0814,9,7
+400,elig_ndcg20,ranknet - logistic_regression (binary labels),,,-0.0524,-0.0719,-0.0329,9,0
+400,elig_ndcg20,ranknet - xgb (binary labels),,,0.0176,-0.011,0.0463,9,7
+400,elig_p20,ranknet: confidence-weighted - binary,0.6089,0.5786,0.0303,0.0114,0.0491,9,7
+400,elig_p20,xgb: confidence-weighted - binary,0.5919,0.5792,0.0128,-0.0003,0.0259,9,7
+400,elig_p20,logistic_regression: confidence-weighted - binary,0.6219,0.6206,0.0014,-0.0096,0.0124,9,4
+400,elig_p20,ranknet - logistic_regression (confidence-weighted labels),,,-0.0131,-0.0348,0.0087,9,3
+400,elig_p20,ranknet - xgb (confidence-weighted labels),,,0.0169,-0.0274,0.0613,9,6
+400,elig_p20,ranknet - logistic_regression (binary labels),,,-0.0419,-0.065,-0.0189,9,0
+400,elig_p20,ranknet - xgb (binary labels),,,-0.0006,-0.0275,0.0264,9,4
+400,elig_auc,ranknet: confidence-weighted - binary,0.942,0.9357,0.0063,0.0031,0.0095,9,8
+400,elig_auc,xgb: confidence-weighted - binary,0.941,0.94,0.0009,0.0003,0.0015,9,8
+400,elig_auc,logistic_regression: confidence-weighted - binary,0.9421,0.9438,-0.0017,-0.0026,-0.0009,9,0
+400,elig_auc,ranknet - logistic_regression (confidence-weighted labels),,,-0.0,-0.0019,0.0018,9,5
+400,elig_auc,ranknet - xgb (confidence-weighted labels),,,0.0011,-0.0016,0.0037,9,6
+400,elig_auc,ranknet - logistic_regression (binary labels),,,-0.0081,-0.0125,-0.0037,9,1
+400,elig_auc,ranknet - xgb (binary labels),,,-0.0043,-0.0083,-0.0003,9,1
+1000,elig_ndcg20,ranknet: confidence-weighted - binary,0.7234,0.7013,0.0222,-0.0171,0.0614,9,5
+1000,elig_ndcg20,xgb: confidence-weighted - binary,0.7014,0.704,-0.0026,-0.0126,0.0074,9,3
+1000,elig_ndcg20,logistic_regression: confidence-weighted - binary,0.7165,0.7181,-0.0016,-0.0159,0.0127,9,3
+1000,elig_ndcg20,ranknet - logistic_regression (confidence-weighted labels),,,0.0069,-0.0248,0.0386,9,5
+1000,elig_ndcg20,ranknet - xgb (confidence-weighted labels),,,0.022,-0.0246,0.0687,9,6
+1000,elig_ndcg20,ranknet - logistic_regression (binary labels),,,-0.0169,-0.0443,0.0106,9,3
+1000,elig_ndcg20,ranknet - xgb (binary labels),,,-0.0027,-0.0276,0.0221,9,4
+1000,elig_p20,ranknet: confidence-weighted - binary,0.6558,0.6389,0.0169,-0.0262,0.06,9,6
+1000,elig_p20,xgb: confidence-weighted - binary,0.6519,0.6464,0.0056,-0.0074,0.0185,9,5
+1000,elig_p20,logistic_regression: confidence-weighted - binary,0.6533,0.6517,0.0017,-0.0093,0.0127,9,4
+1000,elig_p20,ranknet - logistic_regression (confidence-weighted labels),,,0.0025,-0.0284,0.0334,9,5
+1000,elig_p20,ranknet - xgb (confidence-weighted labels),,,0.0039,-0.0472,0.055,9,5
+1000,elig_p20,ranknet - logistic_regression (binary labels),,,-0.0128,-0.0381,0.0125,9,4
+1000,elig_p20,ranknet - xgb (binary labels),,,-0.0075,-0.0304,0.0154,9,5
+1000,elig_auc,ranknet: confidence-weighted - binary,0.9575,0.9541,0.0034,-0.0047,0.0115,9,3
+1000,elig_auc,xgb: confidence-weighted - binary,0.962,0.962,-0.0,-0.0008,0.0007,9,6
+1000,elig_auc,logistic_regression: confidence-weighted - binary,0.9516,0.9523,-0.0007,-0.0023,0.0009,9,3
+1000,elig_auc,ranknet - logistic_regression (confidence-weighted labels),,,0.0059,0.0048,0.007,9,9
+1000,elig_auc,ranknet - xgb (confidence-weighted labels),,,-0.0046,-0.0056,-0.0035,9,0
+1000,elig_auc,ranknet - logistic_regression (binary labels),,,0.0018,-0.0076,0.0111,9,6
+1000,elig_auc,ranknet - xgb (binary labels),,,-0.008,-0.0157,-0.0003,9,1
+2000,elig_ndcg20,ranknet: confidence-weighted - binary,0.7444,0.7285,0.0159,-0.0284,0.0602,9,3
+2000,elig_ndcg20,xgb: confidence-weighted - binary,0.7544,0.7535,0.001,-0.0106,0.0126,9,4
+2000,elig_ndcg20,logistic_regression: confidence-weighted - binary,0.7428,0.744,-0.0012,-0.0107,0.0083,9,4
+2000,elig_ndcg20,ranknet - logistic_regression (confidence-weighted labels),,,0.0016,-0.0329,0.0362,9,5
+2000,elig_ndcg20,ranknet - xgb (confidence-weighted labels),,,-0.01,-0.0456,0.0256,9,5
+2000,elig_ndcg20,ranknet - logistic_regression (binary labels),,,-0.0155,-0.0396,0.0086,9,4
+2000,elig_ndcg20,ranknet - xgb (binary labels),,,-0.025,-0.0517,0.0017,9,2
+2000,elig_p20,ranknet: confidence-weighted - binary,0.685,0.6681,0.0169,-0.0292,0.0631,9,5
+2000,elig_p20,xgb: confidence-weighted - binary,0.6972,0.6914,0.0058,-0.0034,0.0151,9,6
+2000,elig_p20,logistic_regression: confidence-weighted - binary,0.6764,0.6769,-0.0006,-0.0121,0.011,9,4
+2000,elig_p20,ranknet - logistic_regression (confidence-weighted labels),,,0.0086,-0.0221,0.0393,9,5
+2000,elig_p20,ranknet - xgb (confidence-weighted labels),,,-0.0122,-0.0542,0.0298,9,4
+2000,elig_p20,ranknet - logistic_regression (binary labels),,,-0.0089,-0.0398,0.0221,9,4
+2000,elig_p20,ranknet - xgb (binary labels),,,-0.0233,-0.0502,0.0035,9,2
+2000,elig_auc,ranknet: confidence-weighted - binary,0.9676,0.9607,0.0069,-0.0044,0.0181,9,4
+2000,elig_auc,xgb: confidence-weighted - binary,0.9702,0.9706,-0.0004,-0.0008,-0.0001,9,2
+2000,elig_auc,logistic_regression: confidence-weighted - binary,0.9559,0.9572,-0.0013,-0.0021,-0.0004,9,1
+2000,elig_auc,ranknet - logistic_regression (confidence-weighted labels),,,0.0117,0.0101,0.0133,9,9
+2000,elig_auc,ranknet - xgb (confidence-weighted labels),,,-0.0026,-0.0048,-0.0004,9,3
+2000,elig_auc,ranknet - logistic_regression (binary labels),,,0.0035,-0.0087,0.0157,9,6
+2000,elig_auc,ranknet - xgb (binary labels),,,-0.0099,-0.0223,0.0025,9,3

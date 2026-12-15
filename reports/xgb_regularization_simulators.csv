@@ -1,0 +1,7 @@
+pairs,regularization,accuracy,auc,ndcg20,p20
+100,article,0.8143,0.9071,0.5443,0.4817
+100,default_regularization,0.84,0.9196,0.5757,0.5133
+400,article,0.8895,0.9576,0.6923,0.615
+400,default_regularization,0.8997,0.9627,0.6941,0.6217
+1000,article,0.9204,0.9732,0.7165,0.6467
+1000,default_regularization,0.9188,0.9728,0.6857,0.625

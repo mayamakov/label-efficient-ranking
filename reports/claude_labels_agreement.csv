@@ -1,0 +1,7 @@
+pairs,rater_a,rater_b,n_pairs,agreement
+test_r1,claude-haiku-5-5,claude-sonnet-5-5,200,0.98
+test_r1,claude-haiku-5-5,claude-opus-5-5,200,0.885
+test_r1,claude-sonnet-5-5,claude-opus-5-5,200,0.885
+train,claude-haiku-5-5,claude-sonnet-5-5,1500,0.97
+train,claude-haiku-5-5,claude-opus-5-5,1500,0.9447
+train,claude-sonnet-5-5,claude-opus-5-5,1500,0.9253

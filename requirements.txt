@@ -1,0 +1,14 @@
+# package versions used for the article (Python 3.13)
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+scikit-learn-intelex==2025.7.0
+torch==2.7.0
+xgboost==3.0.2
+lightgbm==4.6.0
+optuna==4.4.0
+openpyxl==3.1.5
+matplotlib==3.10.3
+seaborn
+graphviz
